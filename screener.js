@@ -6,7 +6,7 @@ const Screener = (() => {
   // "acc" must never look like the full three-way Code 33 test.
   const predicateLabels = {
     accelerating: "sales YoY and PAT YoY both rising over the last three contiguous quarters (AND)",
-    code33Lite: "2 of 3 in the latest quarter: EPS YoY ≥20 %, sales YoY ≥20 %, margin ≥ year-ago",
+    code33Lite: "last 3 contiguous quarters: sales YoY ≥ 20%, EPS YoY ≥ 20% (or EPS turnaround), operating margin up YoY",
   };
   /* Named, versioned research templates (SPEC-AI §4.4). ``sepa-v1`` is the policy the
      published Ready gate applies; ``eps-led-v1`` is a *different* template offered as a
